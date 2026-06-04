@@ -5,9 +5,7 @@
 ## 👨‍💻 About Me
 - 🎓 Studying **Computer Science & Computer Engineering**
 - 💻 Passionate about **software development** and **AI & automation**
-- 🤖 Working on **Círculo** (my own social network) and **Hueco** (an Android app)
-- 🎮 Developing **Deep Digs**, a gamified Pomodoro app for Android
-- 🚀 Exploring **Unity ML-Agents**, **Gym + PyBullet**, and **Firebase integration**
+- 🤖 Working on **Círculo** (my own social network)
 - 🛠️ Learning and using **Kotlin Jetpack Compose** for Android apps
 
 ---

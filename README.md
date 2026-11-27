@@ -2,8 +2,6 @@
 
 I study Computer Science + Computer Engineering at Universidad Rey Juan Carlos (Madrid) and I build complete products: design, code, tests, and shipping them to real stores and real users.
 
-Most of my code today is written together with AI coding agents (Claude Code). My job in that loop is deciding what to build, reviewing what comes out, and writing the checks that prove it works.
-
 **What I've shipped**
 
 - **[SCRATCH!](https://github.com/SrCapuchino/scratch-billar)**: a roguelike pool game. One TypeScript codebase for Android, Windows and iOS, with online sync through Firebase. About 40 automated checks, including bots that play hundreds of runs looking for soft-locks and a test that compares the aim guide against the real physics.

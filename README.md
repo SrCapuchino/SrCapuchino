@@ -1,54 +1,18 @@
-<div align="center">
-  <h1>Hi there! I'm Sergio 👋</h1>
-</div>
+### Hola, soy Sergio
 
-## 👨‍💻 About Me
-- 🎓 Studying **Computer Science & Computer Engineering**
-- 💻 Passionate about **software development** and **AI & automation**
-- 🤖 Working on **Círculo** (my own social network)
-- 🛠️ Learning and using **Kotlin Jetpack Compose** for Android apps
+I study Computer Science + Computer Engineering at Universidad Rey Juan Carlos (Madrid) and I build complete products: design, code, tests, and shipping them to real stores and real users.
 
----
+Most of my code today is written together with AI coding agents (Claude Code). My job in that loop is deciding what to build, reviewing what comes out, and writing the checks that prove it works.
 
-## 🛠️ Languages & Tools
-<p align="center">
-  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="50" height="50"/></a>
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="50" height="50"/></a>
-  <a href="https://www.java.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="50" height="50"/></a>
-  <a href="https://kotlinlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="50" height="50"/></a>
-  <a href="https://unity.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" width="50" height="50"/></a>
-  <a href="https://firebase.google.com/"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="50" height="50"/></a>
-  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="50" height="50"/></a>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="50" height="50"/></a>
-</p>
+**What I've shipped**
 
----
+- **[SCRATCH!](https://github.com/SrCapuchino/scratch-billar)**: a roguelike pool game. One TypeScript codebase for Android, Windows and iOS, with online sync through Firebase. About 40 automated checks, including bots that play hundreds of runs looking for soft-locks and a test that compares the aim guide against the real physics.
+- **Círculo**: a private social network for Android (Kotlin + Jetpack Compose + Firebase), [live on Google Play](https://play.google.com/store/apps/details?id=com.capuchino.circulo).
+- **Workshop booking system**: Next.js + Supabase (Postgres with row-level security) for a real car repair shop. In progress, private.
+- **Job alert tracker**: Node.js + GitHub Actions cron that pulls offers from Adzuna, EURES and email alerts and pushes them to an Android app. I built it for my mum.
 
-## 📊 GitHub Stats
-<p align="center">
-  <img height="140em" src="https://github-readme-stats.vercel.app/api?username=SrCapuchino&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="140em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrCapuchino&layout=compact&langs_count=8&theme=algolia"/>
-</p>
+**Stack I use most:** TypeScript · Kotlin · Firebase · Supabase/Postgres · Playwright · GitHub Actions. From uni: C, Java, OpenGL/GLSL, MIPS assembly.
 
----
+**Looking for:** internships or junior roles in full-stack or AI product development. Madrid or remote.
 
-## 🔥 Streak Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SrCapuchino&theme=algolia" alt="GitHub Streak" />
-</p>
-
----
-
-## 📢 Connect with Me
-<p align="center">
-  <a href="https://github.com/SrCapuchino"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://discord.gg/gCw7RdCwKP"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-</p>
-
----
-
-## 👀 Profile Views
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SrCapuchino&color=blue&style=flat-square" alt="Profile Views" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/sergio-capuchino-1613382a6/) · capuchinopalomino@gmail.com
